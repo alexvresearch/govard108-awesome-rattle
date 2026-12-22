@@ -461,6 +461,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [coilmend](https://github.com/iluebbe/coilmend) - Reed-Solomon error correction.
 - [Diamondback](https://github.com/MacHatter1/rattle-queue) - In-memory job queue that rejects late acknowledgements after a lease expires or a job changes hands.
 - [coilroute](https://github.com/iluebbe/coilroute) - Dijkstra shortest paths with proofs that each route exists and none is cheaper.
+- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrame library with CSV, JSON Lines, Arrow IPC, Parquet, lazy queries, joins and time series; selected operations have AnTT proofs and codecs have runtime tests.
 
 ### Math and machine learning
 

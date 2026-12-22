@@ -471,7 +471,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [sattle](https://github.com/ozanerdem/sattle) - Programmable SAT solver.
 - [verified-trajectories](https://github.com/allwinlucious/verified-trajectories) - Motion trajectory generation, with math in Lean and code in Rattle.
 - [rattleR](https://github.com/oryxonchain/rattleR) - Selected R operations, tested against GNU R.
-- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, random forests, k-means, k-NN, pipelines and persistence; AnTT proves 23 holdout index postconditions and the public target is unproved.
+- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, forests, k-means and pipelines; holdout splits are proved.
 
 ### Databases
 

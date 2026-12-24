@@ -567,6 +567,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Stele](https://github.com/larsgart/stele) - Embedded transactional key-value store with a proved B+ tree and crash-safe commit protocol.
 - [LemmaDB](https://github.com/reachjalil/lemmadb) - Small PostgreSQL-compatible database with AnTT proofs of its design; the code is tested, not proved.
 - [redb-rattle](https://github.com/jiayaoqijia/redb-rattle) - Embedded key-value store after `redb`, with a proof that a crash keeps the old or new state.
+- [rattle-store](https://github.com/papaonlegs/rattle-store) - Durable typed record store with secondary indexes, atomic batches and crash recovery, built on rattle-journal.
 
 ### Graphics, UI and physics
 
@@ -577,6 +578,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [OpenGL in Rattle](https://github.com/haow85/OpenGL_in_Rattle) - OpenGL bindings and examples.
 - [qtbridge-rattle](https://github.com/prnogaj/qtbridge-rattle) - Bridge for Qt Quick apps with logic in Rattle and the interface in QML.
 - [Rattle Native](https://github.com/RattleNative/rattle-native) - Framework that compiles TSX screens to native Linux desktop apps, with a proved tree diff.
+- [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
 
 ### Command line
 
@@ -600,6 +602,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 
 - [rattle-libs](https://github.com/johnpyp/rattle-libs) - Standalone libraries, command-line tools and examples built with Bazel.
 - [rattle-seeds](https://github.com/apenugon/rattle-seeds) - Verified base packages for maraca: HTTP, TLS 1.3, crypto, JSON, TOML and more.
+- [rattle-tf2](https://github.com/joekiller/rattle-tf2) - Ports of six Team Fortress 2 crates for prices, items, SKUs, colors and Steam codes.
 
 ## Applications
 
@@ -778,6 +781,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-hpl-osu](https://github.com/dingp/rattle-hpl-osu) - Distributed HPL and OSU MPI benchmarks on Slurm.
 - [rattlebench](https://github.com/rattle-stack/rattlebench) - Offline benchmark of coding agents on contract implementation, review and proof repair.
 - [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that measure how often LLM answers pass every test but are not proved.
+- [rattle-zlib-energy](https://github.com/chakib-belgaid/rattle-zlib-energy) - CPU energy of the verified zlib and its proof checks against Rust and Python, with raw data.
 
 ## Community
 

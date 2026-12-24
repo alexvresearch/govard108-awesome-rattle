@@ -238,6 +238,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [highlightjs-rattle](https://github.com/rattle-school/highlightjs-rattle) - Highlight.js grammars for `.rt` and `.antt` files, with AnTT colored inside contracts.
 - [monaco-rattle](https://github.com/rattle-school/monaco-rattle) - Highlighting of `.rt` and `.antt` files for the Monaco editor, with AnTT colored inside contracts.
 - [vscode-rattle (rattle-foundation)](https://github.com/rattle-foundation/vscode-rattle) - VS Code extension that shows errors, open proof goals and counterexamples at their lines.
+- [Rattle Highlight](https://github.com/jsl/rattle-highlight) - Dependency-free JavaScript highlighter for web pages and mdBook, with a proof checker in WebAssembly. ([Playground](https://rattleshed.dev/playground/))
 
 ## Tooling
 
@@ -353,6 +354,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-wasm (RattleNative)](https://github.com/RattleNative/rattle-wasm) - WebAssembly backend and SDK built from MIR, with Cloudflare Workers examples.
 - [rattle-wasm (by77er)](https://github.com/by77er/rattle-wasm) - WebAssembly backend for whole programs, with an AnTT proof that the module keeps the verified claim.
 - [rattle-wasm-llvm](https://github.com/midagedev/rattle-wasm-llvm) - Compiles libraries to WebAssembly through LLVM for JavaScript to call, tested but not proved.
+- [ygg-rattle-wasm](https://github.com/mozabes/ygg-rattle-wasm) - Compiles whole programs to WebAssembly for browsers and Node, with threads, files, sockets and WebGPU.
 
 ### Community forks
 
@@ -623,6 +625,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ratshade](https://github.com/ay27/ratshade) - Headless 3D renderer for OBJ, PLY, STL, glTF, Blender and FBX files, with a proved shader compiler.
 - [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - Port of Doom proved free of panics, with game state compared to the C original on every tic.
 - [Drape](https://github.com/makarov-mm/rattle-drape) - Interactive 3D cloth simulator for Windows, with physics running under WSL 2.
+- [rattledex](https://github.com/Decryptu/rattledex) - Shows Pokémon sprites in the terminal, proved memory safe, with output checked against its Zig original.
 
 ### Developer tools
 
@@ -703,6 +706,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-llm](https://github.com/liubf21/rattle-llm) - Qwen2.5 CPU inference engine with a proved GGUF parser and tokenizer.
 - [Vespr](https://github.com/braininahat/vespr) - GPT-2 inference proved end to end, sped up by agents under a proof gate.
 - [strictpatch](https://github.com/Moha-df/strictpatch) - Applies SEARCH/REPLACE file edits only on one exact match, with a proved matching engine.
+- [zipformer-rattle](https://github.com/ttv20/zipformer-rattle) - Speech recognition engine for Zipformer2 models, written in the Rust dialect without proofs.
 
 ### Finance and blockchain apps
 
@@ -730,6 +734,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [aero-verified](https://github.com/alex-janjic/aero-verified) - FAA pilot currency, flight, duty and rest rules, proved to match their formal spec.
 - [ros2_rattle](https://github.com/melnykai/ros2_rattle) - ROS 2 topic, service and action nodes that call the C client library through shims, unproved.
 - [zhl16c-rattle](https://github.com/hirokifukui/zhl16c-rattle) - No-decompression limit of the Bühlmann ZHL-16C diving model with proved error bounds, not for diving.
+- [Proof chip](https://github.com/Vivek0712/proof-chip) - RISC-V core in Verilog checked against the specification, with a proved expression compiler that runs on it.
 
 ## AnTT and Formal Proofs
 

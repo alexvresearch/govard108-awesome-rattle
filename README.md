@@ -198,6 +198,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle vs Rust](https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes) - Comparison for Rust developers.
 - [The sacred object in mathematics](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276) - Background on the AnTT proof of the Generalized Riemann Hypothesis.
 - [Rattle in Peace](https://github.com/scadastrangelove/rattle-in-peace) - Experiments on where contracts come from, with a bench of five real Rust bugs.
+- [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with data: what the contracts of public projects leave out, and what differential testing of the compiler finds.
 
 ### News coverage
 

@@ -650,6 +650,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattlesnap](https://github.com/FiExplorer11020/rattlesnap) - Turns source code into PNG images without a browser, built without proofs.
 - [pbr-rattle](https://github.com/apenugon/pbr-rattle) - Generates seamless PBR texture sets (albedo, normal, roughness, height, AO) as PNG without a GPU.
 - [merm](https://github.com/apenugon/merm) - Renders flowchart, sequence, state, ER and class Mermaid diagrams to SVG without Node.js or Chromium.
+- [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Converts DOCX, XLSX, PPTX, HTML, CSV, JSON and PDF to Markdown, with proved zip-bomb and XXE guards.
+- [moviepy-rattle](https://github.com/apenugon/moviepy-rattle) - Renders motion graphics from `.comp` scripts to PNG, GIF and YUV4MPEG2 without FFmpeg.
 
 ### Servers and storage
 

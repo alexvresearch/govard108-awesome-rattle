@@ -236,6 +236,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [ij-rattle](https://github.com/jonnyzzz/ij-rattle) - IntelliJ plugin with highlighting for `.rt` and `.antt` files and AnTT inside contracts.
 - [highlightjs-rattle](https://github.com/rattle-school/highlightjs-rattle) - Highlight.js grammars for `.rt` and `.antt` files, with AnTT colored inside contracts.
 - [monaco-rattle](https://github.com/rattle-school/monaco-rattle) - Highlighting of `.rt` and `.antt` files for the Monaco editor, with AnTT colored inside contracts.
+- [vscode-rattle (rattle-foundation)](https://github.com/rattle-foundation/vscode-rattle) - VS Code extension that shows errors, open proof goals and counterexamples at their lines.
 
 ## Tooling
 
@@ -410,6 +411,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-service](https://github.com/by77er/rattle-service) - Composable service layers for authorization, limits, timeouts and logging, with proofs about whole stacks.
 - [smoltcp-rattle](https://github.com/jiayaoqijia/smoltcp-rattle) - TCP/IP stack for small devices after `smoltcp`, with proved TCP, UDP and ICMP sockets.
 - [etherparse-rattle](https://github.com/jiayaoqijia/etherparse-rattle) - Network packet parser after the `etherparse` crate, with every layer proved to lie inside its packet.
+- [rattle-axum](https://github.com/jtrefry/rattle-axum) - Axum-style HTTP and WebSocket server library where unguarded or unreachable routes do not compile.
 
 ### Serialization and formats
 
@@ -438,6 +440,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fdt-rattle](https://github.com/jiayaoqijia/fdt-rattle) - Flattened device tree reader, proved to return exactly the nodes and properties in the specification.
 - [coilcsv](https://github.com/iluebbe/coilcsv) - CSV reader and writer, proved to accept exactly the grammar and read back what it wrote.
 - [chrono-rattle](https://github.com/jiayaoqijia/chrono-rattle) - Dates, times, offsets and RFC 3339 text after the `chrono` crate, with proved calendar rules.
+- [rattle-xml](https://github.com/relationalproof/rattle-xml) - XML 1.0 parser, validator, DOM and canonicalizer with a streaming mode and proved command-line tools.
+- [fatfs-rattle](https://github.com/jiayaoqijia/fatfs-rattle) - Reads and writes FAT12, FAT16 and FAT32 volumes with long names, and mounts them through FUSE.
 
 ### Text and Unicode
 
@@ -486,6 +490,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-pki](https://github.com/mikekelly/rattle-pki) - X.509 certificates and requests for a post-quantum ML-DSA chain, with proved encoding and path checks.
 - [provenjwt](https://github.com/CuKhoi/provenjwt) - HS256 JWT verifier proved to accept exactly what its specification allows, with attack tokens for testing other libraries.
 - [rsa-rattle](https://github.com/jiayaoqijia/rsa-rattle) - RSA signatures with PKCS#1 v1.5 and PSS after the `rsa` crate, proved against RFC 8017.
+- [hpke-rattle](https://github.com/jiayaoqijia/hpke-rattle) - Hybrid public key encryption proved against RFC 9180, including that the receiver opens what was sealed.
 
 ### Compression and images
 
@@ -524,6 +529,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [hdrhistogram-rattle](https://github.com/jiayaoqijia/hdrhistogram-rattle) - High dynamic range histograms for latency percentiles, with proved buckets and quantiles.
 - [hashbrown-rattle](https://github.com/jiayaoqijia/hashbrown-rattle) - Hash map and set with the hashbrown interface, proved to behave as a mathematical map.
 - [petgraph-rattle](https://github.com/jiayaoqijia/petgraph-rattle) - Directed graphs with the petgraph interface and proved reachability, topological order and shortest paths.
+- [rejoin](https://github.com/BackendCat/rejoin) - Replicated counters, register and set (CRDTs) whose merges are proved to converge.
 
 ### Math and machine learning
 
@@ -540,6 +546,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleCV](https://github.com/Sakiel2025/RattleCV) - Object detection post-processing with proved ranking and non-maximum suppression, plus Python bindings.
 - [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with broadcasting, matrix products, gradients and AnTT contracts.
 - [rattle-verified-llama-cpu-kernels](https://github.com/airjan-airlines/rattle-verified-llama-cpu-kernels) - Scalar llama.cpp kernels rewritten with proved floating-point error bounds.
+- [unsatcert](https://github.com/BackendCat/unsatcert) - Checker for LRAT certificates from SAT solvers: an accepted formula is proved unsatisfiable.
 
 ### Databases
 
@@ -742,6 +749,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [smithy-antt](https://github.com/zeroae/smithy-antt) - Compiles AWS Smithy API models into checked AnTT libraries.
 - [antt-distributed](https://github.com/zeroae/antt-distributed) - Distributed systems theory without axioms: linearizability, clocks, CRDTs and the CAP theorem.
 - [rattle-constant-time](https://github.com/jlov7/rattle-constant-time) - Proof that compiled X25519 runs the same instructions and memory addresses for every secret key.
+- [antt-aarch64](https://github.com/zeroae/antt-aarch64) - Model of AArch64 integer, branch and system instructions without axioms, with encoder and decoder proofs.
 
 ## Benchmarks
 

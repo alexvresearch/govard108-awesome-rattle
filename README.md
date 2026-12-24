@@ -416,6 +416,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [smoltcp-rattle](https://github.com/jiayaoqijia/smoltcp-rattle) - TCP/IP stack for small devices after `smoltcp`, with proved TCP, UDP and ICMP sockets.
 - [etherparse-rattle](https://github.com/jiayaoqijia/etherparse-rattle) - Network packet parser after the `etherparse` crate, with every layer proved to lie inside its packet.
 - [rattle-axum](https://github.com/jtrefry/rattle-axum) - Axum-style HTTP and WebSocket server library where unguarded or unreachable routes do not compile.
+- [discv5-rattle](https://github.com/jiayaoqijia/discv5-rattle) - Ethereum node discovery (discv5.1 and node records), proved never to panic.
+- [libp2p-rattle](https://github.com/jiayaoqijia/libp2p-rattle) - Parts of libp2p for Ethereum consensus clients, such as Noise, yamux and gossipsub, proved never to panic.
 
 ### Serialization and formats
 
@@ -446,6 +448,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [chrono-rattle](https://github.com/jiayaoqijia/chrono-rattle) - Dates, times, offsets and RFC 3339 text after the `chrono` crate, with proved calendar rules.
 - [rattle-xml](https://github.com/relationalproof/rattle-xml) - XML 1.0 parser, validator, DOM and canonicalizer with a streaming mode and proved command-line tools.
 - [fatfs-rattle](https://github.com/jiayaoqijia/fatfs-rattle) - Reads and writes FAT12, FAT16 and FAT32 volumes with long names, and mounts them through FUSE.
+- [rattle-ssz](https://github.com/parithosh/rattle-ssz) - Ethereum's Simple Serialize with hashing, proved against EthLib and also packaged as a crate for stable Rust.
 
 ### Text and Unicode
 
@@ -581,6 +584,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ratterm](https://github.com/KakiGit/ratterm) - Terminal I/O in the style of crossterm.
 - [rattle-args](https://github.com/by77er/rattle-args) - Derive-based argument parser in the style of clap, proved to accept exactly its grammar.
 - [rattle-process](https://github.com/papaonlegs/rattle-process) - Starts child processes through `posix_spawn`, with pipes, process groups, signals and deadlines.
+- [raisedot](https://github.com/BackendCat/raisedot) - Draws shapes, text, pictures and animations in the terminal with Braille dots, proved against a written specification.
 
 ### Finance and blockchain
 
@@ -656,6 +660,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [merm](https://github.com/apenugon/merm) - Renders flowchart, sequence, state, ER and class Mermaid diagrams to SVG without Node.js or Chromium.
 - [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Converts DOCX, XLSX, PPTX, HTML, CSV, JSON and PDF to Markdown, with proved zip-bomb and XXE guards.
 - [moviepy-rattle](https://github.com/apenugon/moviepy-rattle) - Renders motion graphics from `.comp` scripts to PNG, GIF and YUV4MPEG2 without FFmpeg.
+- [hexyl-rattle-test](https://github.com/MrPotato123540/hexyl-rattle-test) - Hex viewer that rewrites part of hexyl with proved output, measured against the original.
 
 ### Servers and storage
 
@@ -724,6 +729,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [fluxd-rattle](https://github.com/Sikbik/fluxd-rattle) - Flux archive node that verifies every block and serves JSON-RPC.
 - [eth-cl-rattle](https://github.com/jiayaoqijia/eth-cl-rattle) - Ethereum consensus core proved never to panic, tested on the official consensus tests.
 - [Barchan](https://github.com/Envy-Life/barchan) - Experimental compiler from proved functions to EVM bytecode through Yul.
+- [n42-ra](https://github.com/n42blockchain/n42-ra) - Research node for the N42 chain with its own EVM, consensus and storage, mostly unproved.
 
 ### Science and engineering
 

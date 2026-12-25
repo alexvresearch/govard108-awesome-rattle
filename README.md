@@ -325,6 +325,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-lora](https://github.com/JMHenri/rattle-lora) - Rattle-100 benchmark and a LoRA fine-tune for Rattle code generation.
 - [Rattle On](https://github.com/xiaolai/rattle-on) - MCP server that proves design models and replays their cases against Python and Go code.
 - [Sistrum](https://github.com/relationalproof/sistrum) - Referee for agents porting libraries: rebuilds each step and records which functions are safe, total and proved.
+- [rattlecage](https://github.com/offlineartisan/rattlecage) - Agent skills and portable proofs for optimizing audio and signal-processing code.
 
 ## Ports and Forks
 
@@ -420,6 +421,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-axum](https://github.com/jtrefry/rattle-axum) - Axum-style HTTP and WebSocket server library where unguarded or unreachable routes do not compile.
 - [discv5-rattle](https://github.com/jiayaoqijia/discv5-rattle) - Ethereum node discovery (discv5.1 and node records), proved never to panic.
 - [libp2p-rattle](https://github.com/jiayaoqijia/libp2p-rattle) - Parts of libp2p for Ethereum consensus clients, such as Noise, yamux and gossipsub, proved never to panic.
+- [matchit-rattle](https://github.com/jiayaoqijia/matchit-rattle) - URL router after the `matchit` crate, proved to pick the route its definition picks.
 
 ### Serialization and formats
 
@@ -451,6 +453,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-xml](https://github.com/relationalproof/rattle-xml) - XML 1.0 parser, validator, DOM and canonicalizer with a streaming mode and proved command-line tools.
 - [fatfs-rattle](https://github.com/jiayaoqijia/fatfs-rattle) - Reads and writes FAT12, FAT16 and FAT32 volumes with long names, and mounts them through FUSE.
 - [rattle-ssz](https://github.com/parithosh/rattle-ssz) - Ethereum's Simple Serialize with hashing, proved against EthLib and also packaged as a crate for stable Rust.
+- [gguf-rattle](https://github.com/jiayaoqijia/gguf-rattle) - Reader for GGUF model files that keeps every tensor inside the file, proved against a written format definition.
 
 ### Text and Unicode
 
@@ -501,6 +504,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rsa-rattle](https://github.com/jiayaoqijia/rsa-rattle) - RSA signatures with PKCS#1 v1.5 and PSS after the `rsa` crate, proved against RFC 8017.
 - [hpke-rattle](https://github.com/jiayaoqijia/hpke-rattle) - Hybrid public key encryption proved against RFC 9180, including that the receiver opens what was sealed.
 - [passhash](https://github.com/BackendCat/passhash) - Password hashing with Argon2id and scrypt, proved equal to a written definition of both.
+- [aes-rattle](https://github.com/jiayaoqijia/aes-rattle) - AES with counter and CBC modes, proved against FIPS 197; constant time is not proved.
+- [ratchet](https://github.com/BackendCat/ratchet) - Matrix end-to-end encryption (Olm and Megolm), proved to compute the messages the protocol prescribes.
 
 ### Compression and images
 
@@ -518,6 +523,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [png-rattle](https://github.com/jiayaoqijia/png-rattle) - PNG reader and writer for every color type and bit depth, with proved filters, sizes and pixels.
 - [ruzstd-rattle](https://github.com/jiayaoqijia/ruzstd-rattle) - Zstandard decoder proved never to panic, with its steps proved against RFC 8878.
 - [zune-jpeg-rattle](https://github.com/jiayaoqijia/zune-jpeg-rattle) - Baseline and progressive JPEG decoder after the `zune-jpeg` crate, with proved pixel arithmetic.
+- [lzma-rust2-rattle](https://github.com/jiayaoqijia/lzma-rust2-rattle) - LZMA, LZMA2 and XZ decoder after the `lzma-rust2` crate, proved against the format specifications.
 
 ### Data structures
 
@@ -560,6 +566,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-verified-llama-cpu-kernels](https://github.com/airjan-airlines/rattle-verified-llama-cpu-kernels) - Scalar llama.cpp kernels rewritten with proved floating-point error bounds.
 - [unsatcert](https://github.com/BackendCat/unsatcert) - Checker for LRAT certificates from SAT solvers: an accepted formula is proved unsatisfiable.
 - [isp-linear-solver](https://github.com/PicksPeng/isp-linear-solver) - Linear system solver proved to meet a requested residual tolerance, with a paper on its specification.
+- [rattle-encoder](https://github.com/papaonlegs/rattle-encoder) - Runs small BERT sentence-embedding models on one CPU core, proved never to panic.
 
 ### Databases
 
@@ -640,6 +647,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - Port of Doom proved free of panics, with game state compared to the C original on every tic.
 - [Drape](https://github.com/makarov-mm/rattle-drape) - Interactive 3D cloth simulator for Windows, with physics running under WSL 2.
 - [rattledex](https://github.com/Decryptu/rattledex) - Shows Pokémon sprites in the terminal, proved memory safe, with output checked against its Zig original.
+- [FangEngine](https://github.com/pookiman/FangEngine) - 3D game engine with a procedural open world, proved memory safe on Linux except for its Vulkan and sound code.
 
 ### Developer tools
 

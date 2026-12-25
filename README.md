@@ -199,6 +199,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [The sacred object in mathematics](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276) - Background on the AnTT proof of the Generalized Riemann Hypothesis.
 - [Rattle in Peace](https://github.com/scadastrangelove/rattle-in-peace) - Experiments on where contracts come from, with a bench of five real Rust bugs.
 - [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with data: what the contracts of public projects leave out, and what differential testing of the compiler finds.
+- [Rattle spec gaps](https://github.com/Firsak/rattle-spec-gaps) - Experiment that plants 58 mistakes in a proved server and shows which ten the promises miss.
 
 ### News coverage
 
@@ -291,6 +292,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-doc](https://github.com/by77er/rattle-doc) - Documentation generator like rustdoc that labels what is proved of each function and what the proofs assume.
 - [rattle-warden](https://github.com/davesanvil/rattle-warden) - Finds lines in a change that weaken contracts, tests or CI checks, with a GitHub Action.
 - [rattle-compiler-errors](https://github.com/martinshane/rattle-compiler-errors) - Explains 275 compiler refusals and shows a proved fix for nearly all of them.
+- [antt-synth](https://github.com/saadfikri/antt-synth) - Fills open AnTT proof goals by trying tactics and checking each candidate with AnTT.
 
 ### Migration and interop
 
@@ -498,6 +500,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [provenjwt](https://github.com/CuKhoi/provenjwt) - HS256 JWT verifier proved to accept exactly what its specification allows, with attack tokens for testing other libraries.
 - [rsa-rattle](https://github.com/jiayaoqijia/rsa-rattle) - RSA signatures with PKCS#1 v1.5 and PSS after the `rsa` crate, proved against RFC 8017.
 - [hpke-rattle](https://github.com/jiayaoqijia/hpke-rattle) - Hybrid public key encryption proved against RFC 9180, including that the receiver opens what was sealed.
+- [passhash](https://github.com/BackendCat/passhash) - Password hashing with Argon2id and scrypt, proved equal to a written definition of both.
 
 ### Compression and images
 
@@ -514,6 +517,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [crc-rattle](https://github.com/jiayaoqijia/crc-rattle) - Every CRC up to 128 bits, with 113 catalog algorithms, proved from polynomial division.
 - [png-rattle](https://github.com/jiayaoqijia/png-rattle) - PNG reader and writer for every color type and bit depth, with proved filters, sizes and pixels.
 - [ruzstd-rattle](https://github.com/jiayaoqijia/ruzstd-rattle) - Zstandard decoder proved never to panic, with its steps proved against RFC 8878.
+- [zune-jpeg-rattle](https://github.com/jiayaoqijia/zune-jpeg-rattle) - Baseline and progressive JPEG decoder after the `zune-jpeg` crate, with proved pixel arithmetic.
 
 ### Data structures
 
@@ -537,6 +541,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [hashbrown-rattle](https://github.com/jiayaoqijia/hashbrown-rattle) - Hash map and set with the hashbrown interface, proved to behave as a mathematical map.
 - [petgraph-rattle](https://github.com/jiayaoqijia/petgraph-rattle) - Directed graphs with the petgraph interface and proved reachability, topological order and shortest paths.
 - [rejoin](https://github.com/BackendCat/rejoin) - Replicated counters, register and set (CRDTs) whose merges are proved to converge.
+- [rattle-search](https://github.com/papaonlegs/rattle-search) - In-memory full-text index with BM25 ranking, proved to return the best matches in order.
 
 ### Math and machine learning
 
@@ -554,6 +559,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with broadcasting, matrix products, gradients and AnTT contracts.
 - [rattle-verified-llama-cpu-kernels](https://github.com/airjan-airlines/rattle-verified-llama-cpu-kernels) - Scalar llama.cpp kernels rewritten with proved floating-point error bounds.
 - [unsatcert](https://github.com/BackendCat/unsatcert) - Checker for LRAT certificates from SAT solvers: an accepted formula is proved unsatisfiable.
+- [isp-linear-solver](https://github.com/PicksPeng/isp-linear-solver) - Linear system solver proved to meet a requested residual tolerance, with a paper on its specification.
 
 ### Databases
 
@@ -664,6 +670,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Converts DOCX, XLSX, PPTX, HTML, CSV, JSON and PDF to Markdown, with proved zip-bomb and XXE guards.
 - [moviepy-rattle](https://github.com/apenugon/moviepy-rattle) - Renders motion graphics from `.comp` scripts to PNG, GIF and YUV4MPEG2 without FFmpeg.
 - [hexyl-rattle-test](https://github.com/MrPotato123540/hexyl-rattle-test) - Hex viewer that rewrites part of hexyl with proved output, measured against the original.
+- [RLint](https://github.com/billsbooth/rlint) - JavaScript linter with ESLint's 64 recommended rules, built without contracts and benchmarked against ESLint and Oxlint.
 
 ### Servers and storage
 
@@ -768,6 +775,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [antt-distributed](https://github.com/zeroae/antt-distributed) - Distributed systems theory without axioms: linearizability, clocks, CRDTs and the CAP theorem.
 - [rattle-constant-time](https://github.com/jlov7/rattle-constant-time) - Proof that compiled X25519 runs the same instructions and memory addresses for every secret key.
 - [antt-aarch64](https://github.com/zeroae/antt-aarch64) - Model of AArch64 integer, branch and system instructions without axioms, with encoder and decoder proofs.
+- [rattle-dragster](https://github.com/maxproske/rattle-dragster) - Proof that 5.57 is the fastest time the Atari 2600 game Dragster can show.
 
 ## Benchmarks
 

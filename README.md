@@ -294,6 +294,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-compiler-errors](https://github.com/martinshane/rattle-compiler-errors) - Explains 275 compiler refusals and shows a proved fix for nearly all of them.
 - [antt-synth](https://github.com/saadfikri/antt-synth) - Fills open AnTT proof goals by trying tactics and checking each candidate with AnTT.
 - [Charmer](https://github.com/Tracework1/Charmer) - Finds wrong answers a contract still accepts and edits that weaken it, without the compiler.
+- [rattle-types](https://github.com/punnerud/rattle-types) - Checks types with conditions for Python, Go, Java and Kotlin, with optional AnTT checking of the proofs.
 
 ### Migration and interop
 
@@ -425,6 +426,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [matchit-rattle](https://github.com/jiayaoqijia/matchit-rattle) - URL router after the `matchit` crate, proved to pick the route its definition picks.
 - [Proven](https://github.com/proven-api/Proven) - API framework where coding agents write handlers and proofs against AnTT contracts that people approve.
 - [rattle-observability](https://github.com/by77er/rattle-observability) - HTTP metrics for Prometheus and OpenTelemetry export, with proved counters and queue; the network code is unproved.
+- [rattle-tls (by77er)](https://github.com/by77er/rattle-tls) - TLS 1.3 over any byte stream: proved wrapper around rustls, with SPIFFE workload identities.
+- [rattle-osc7501](https://github.com/RattleNative/rattle-osc7501) - Program Status Protocol (OSC 7501) codec, stream scanner and record store for terminals, with AnTT contracts.
 
 ### Serialization and formats
 
@@ -479,6 +482,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [encoding_rs-rattle](https://github.com/jiayaoqijia/encoding_rs-rattle) - All 40 web text encodings with the encoding_rs interface, proved against the WHATWG Encoding Standard.
 - [regex-automata-rattle](https://github.com/jiayaoqijia/regex-automata-rattle) - Regular expressions with the syntax of the `regex` crate and a proved PikeVM matcher.
 - [similar-rattle](https://github.com/jiayaoqijia/similar-rattle) - Text and list diffs after the `similar` crate, proved to give both sides back.
+- [fst-rattle](https://github.com/jiayaoqijia/fst-rattle) - Compact sorted maps of byte strings after the `fst` crate, proved to return exactly what was stored.
 
 ### Cryptography
 
@@ -512,6 +516,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [aes-rattle](https://github.com/jiayaoqijia/aes-rattle) - AES with counter and CBC modes, proved against FIPS 197; constant time is not proved.
 - [ratchet](https://github.com/BackendCat/ratchet) - Matrix end-to-end encryption (Olm and Megolm), proved to compute the messages the protocol prescribes.
 - [chacha20poly1305-rattle](https://github.com/jiayaoqijia/chacha20poly1305-rattle) - ChaCha20-Poly1305 and XChaCha20-Poly1305 authenticated encryption, proved against RFC 8439.
+- [schnorrkel-rattle](https://github.com/jiayaoqijia/schnorrkel-rattle) - Schnorr signatures on Ristretto255 (sr25519) with Merlin transcripts, proved against a written specification.
+- [frost-ristretto255-rattle](https://github.com/jiayaoqijia/frost-ristretto255-rattle) - FROST threshold signatures of RFC 9591, proved to verify when enough honest signers take part.
+- [vsss-rs-rattle](https://github.com/jiayaoqijia/vsss-rs-rattle) - Shamir and Feldman secret sharing, proved to recover the secret from enough shares.
 
 ### Compression and images
 
@@ -578,6 +585,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [isp-linear-solver](https://github.com/PicksPeng/isp-linear-solver) - Linear system solver proved to meet a requested residual tolerance, with a paper on its specification.
 - [rattle-encoder](https://github.com/papaonlegs/rattle-encoder) - Runs small BERT sentence-embedding models on one CPU core, proved never to panic.
 - [RattleSAT](https://github.com/mmsbrggr/rattlesat) - Multithreaded SAT solver whose satisfiable and unsatisfiable answers are proved correct.
+- [tinymind-rattle](https://github.com/danmcleran/tinymind-rattle) - Builds the tinymind-rs embedded neural-network library proved memory safe, with contracts for fixed-point arithmetic.
 
 ### Databases
 

@@ -424,6 +424,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [libp2p-rattle](https://github.com/jiayaoqijia/libp2p-rattle) - Parts of libp2p for Ethereum consensus clients, such as Noise, yamux and gossipsub, proved never to panic.
 - [matchit-rattle](https://github.com/jiayaoqijia/matchit-rattle) - URL router after the `matchit` crate, proved to pick the route its definition picks.
 - [Proven](https://github.com/proven-api/Proven) - API framework where coding agents write handlers and proofs against AnTT contracts that people approve.
+- [rattle-observability](https://github.com/by77er/rattle-observability) - HTTP metrics for Prometheus and OpenTelemetry export, with proved counters and queue; the network code is unproved.
 
 ### Serialization and formats
 
@@ -477,6 +478,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [html5-parser](https://github.com/olivetty/html5-parser) - HTML5 tokenizer and tree builder, proved never to abort and always to end.
 - [encoding_rs-rattle](https://github.com/jiayaoqijia/encoding_rs-rattle) - All 40 web text encodings with the encoding_rs interface, proved against the WHATWG Encoding Standard.
 - [regex-automata-rattle](https://github.com/jiayaoqijia/regex-automata-rattle) - Regular expressions with the syntax of the `regex` crate and a proved PikeVM matcher.
+- [similar-rattle](https://github.com/jiayaoqijia/similar-rattle) - Text and list diffs after the `similar` crate, proved to give both sides back.
 
 ### Cryptography
 
@@ -509,6 +511,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [passhash](https://github.com/BackendCat/passhash) - Password hashing with Argon2id and scrypt, proved equal to a written definition of both.
 - [aes-rattle](https://github.com/jiayaoqijia/aes-rattle) - AES with counter and CBC modes, proved against FIPS 197; constant time is not proved.
 - [ratchet](https://github.com/BackendCat/ratchet) - Matrix end-to-end encryption (Olm and Megolm), proved to compute the messages the protocol prescribes.
+- [chacha20poly1305-rattle](https://github.com/jiayaoqijia/chacha20poly1305-rattle) - ChaCha20-Poly1305 and XChaCha20-Poly1305 authenticated encryption, proved against RFC 8439.
 
 ### Compression and images
 
@@ -554,6 +557,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rejoin](https://github.com/BackendCat/rejoin) - Replicated counters, register and set (CRDTs) whose merges are proved to converge.
 - [rattle-search](https://github.com/papaonlegs/rattle-search) - In-memory full-text index with BM25 ranking, proved to return the best matches in order.
 - [raptorq-rattle](https://github.com/jiayaoqijia/raptorq-rattle) - RaptorQ erasure code of RFC 6330: any block the decoder returns is proved to be the original.
+- [virtio-queue-rattle](https://github.com/jiayaoqijia/virtio-queue-rattle) - Device side of a virtio split queue, proved against virtio 1.2 for any guest memory.
 
 ### Math and machine learning
 
@@ -573,6 +577,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [unsatcert](https://github.com/BackendCat/unsatcert) - Checker for LRAT certificates from SAT solvers: an accepted formula is proved unsatisfiable.
 - [isp-linear-solver](https://github.com/PicksPeng/isp-linear-solver) - Linear system solver proved to meet a requested residual tolerance, with a paper on its specification.
 - [rattle-encoder](https://github.com/papaonlegs/rattle-encoder) - Runs small BERT sentence-embedding models on one CPU core, proved never to panic.
+- [RattleSAT](https://github.com/mmsbrggr/rattlesat) - Multithreaded SAT solver whose satisfiable and unsatisfiable answers are proved correct.
 
 ### Databases
 
@@ -616,6 +621,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [vow](https://github.com/NotFully/vow) - Proves promises such as "refund at most what was paid" for every history of commands.
 - [rat-sdk](https://github.com/fwmu/rat-sdk) - Library and starter for Solana programs, with proved account parsing and example vault rules.
 - [rattle-market](https://github.com/BOBER3r/rattle-market) - Prediction market and betting core with a proved loss limit and proved ownership of every coin.
+- [slashing-protection-rattle](https://github.com/jiayaoqijia/slashing-protection-rattle) - Slashing protection for Ethereum validators (EIP-3076), proved never to approve two conflicting messages.
 
 ### Library collections
 
@@ -655,6 +661,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattledex](https://github.com/Decryptu/rattledex) - Shows Pokémon sprites in the terminal, proved memory safe, with output checked against its Zig original.
 - [FangEngine](https://github.com/pookiman/FangEngine) - 3D game engine with a procedural open world, proved memory safe on Linux except for its Vulkan and sound code.
 - [Trailbrake](https://github.com/palemdev/trailbrake) - Sim racing game with its own engine and physics; opponents, wheels and multiplayer are not proved yet.
+- [Silent Night in Rattle](https://github.com/aldegad/silent-night-in-rattle) - Path-traced Christmas short films with synthesized music, rendered on the CPU without external assets.
 
 ### Developer tools
 
@@ -769,6 +776,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ros2_rattle](https://github.com/melnykai/ros2_rattle) - ROS 2 topic, service and action nodes that call the C client library through shims, unproved.
 - [zhl16c-rattle](https://github.com/hirokifukui/zhl16c-rattle) - No-decompression limit of the Bühlmann ZHL-16C diving model with proved error bounds, not for diving.
 - [Proof chip](https://github.com/Vivek0712/proof-chip) - RISC-V core in Verilog checked against the specification, with a proved expression compiler that runs on it.
+- [never-both-green](https://github.com/hellosifat-dev/never-both-green) - Traffic signal controller proved never to let two conflicting directions go at once.
 
 ## AnTT and Formal Proofs
 

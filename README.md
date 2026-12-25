@@ -293,6 +293,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-warden](https://github.com/davesanvil/rattle-warden) - Finds lines in a change that weaken contracts, tests or CI checks, with a GitHub Action.
 - [rattle-compiler-errors](https://github.com/martinshane/rattle-compiler-errors) - Explains 275 compiler refusals and shows a proved fix for nearly all of them.
 - [antt-synth](https://github.com/saadfikri/antt-synth) - Fills open AnTT proof goals by trying tactics and checking each candidate with AnTT.
+- [Charmer](https://github.com/Tracework1/Charmer) - Finds wrong answers a contract still accepts and edits that weaken it, without the compiler.
 
 ### Migration and interop
 
@@ -454,6 +455,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fatfs-rattle](https://github.com/jiayaoqijia/fatfs-rattle) - Reads and writes FAT12, FAT16 and FAT32 volumes with long names, and mounts them through FUSE.
 - [rattle-ssz](https://github.com/parithosh/rattle-ssz) - Ethereum's Simple Serialize with hashing, proved against EthLib and also packaged as a crate for stable Rust.
 - [gguf-rattle](https://github.com/jiayaoqijia/gguf-rattle) - Reader for GGUF model files that keeps every tensor inside the file, proved against a written format definition.
+- [pulldown-cmark-rattle](https://github.com/jiayaoqijia/pulldown-cmark-rattle) - CommonMark parser and HTML writer after the `pulldown-cmark` crate, proved to balance tags and escape text.
 
 ### Text and Unicode
 
@@ -524,6 +526,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ruzstd-rattle](https://github.com/jiayaoqijia/ruzstd-rattle) - Zstandard decoder proved never to panic, with its steps proved against RFC 8878.
 - [zune-jpeg-rattle](https://github.com/jiayaoqijia/zune-jpeg-rattle) - Baseline and progressive JPEG decoder after the `zune-jpeg` crate, with proved pixel arithmetic.
 - [lzma-rust2-rattle](https://github.com/jiayaoqijia/lzma-rust2-rattle) - LZMA, LZMA2 and XZ decoder after the `lzma-rust2` crate, proved against the format specifications.
+- [image-webp-rattle](https://github.com/jiayaoqijia/image-webp-rattle) - WebP decoder and lossless encoder after the `image-webp` crate, with proved pixel arithmetic.
+- [claxon-rattle](https://github.com/jiayaoqijia/claxon-rattle) - FLAC audio decoder after the `claxon` crate, with proved checksums, predictors and stereo decoding.
 
 ### Data structures
 
@@ -548,6 +552,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [petgraph-rattle](https://github.com/jiayaoqijia/petgraph-rattle) - Directed graphs with the petgraph interface and proved reachability, topological order and shortest paths.
 - [rejoin](https://github.com/BackendCat/rejoin) - Replicated counters, register and set (CRDTs) whose merges are proved to converge.
 - [rattle-search](https://github.com/papaonlegs/rattle-search) - In-memory full-text index with BM25 ranking, proved to return the best matches in order.
+- [raptorq-rattle](https://github.com/jiayaoqijia/raptorq-rattle) - RaptorQ erasure code of RFC 6330: any block the decoder returns is proved to be the original.
 
 ### Math and machine learning
 
@@ -648,6 +653,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Drape](https://github.com/makarov-mm/rattle-drape) - Interactive 3D cloth simulator for Windows, with physics running under WSL 2.
 - [rattledex](https://github.com/Decryptu/rattledex) - Shows Pokémon sprites in the terminal, proved memory safe, with output checked against its Zig original.
 - [FangEngine](https://github.com/pookiman/FangEngine) - 3D game engine with a procedural open world, proved memory safe on Linux except for its Vulkan and sound code.
+- [Trailbrake](https://github.com/palemdev/trailbrake) - Sim racing game with its own engine and physics; opponents, wheels and multiplayer are not proved yet.
 
 ### Developer tools
 
@@ -731,6 +737,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Vespr](https://github.com/braininahat/vespr) - GPT-2 inference proved end to end, sped up by agents under a proof gate.
 - [strictpatch](https://github.com/Moha-df/strictpatch) - Applies SEARCH/REPLACE file edits only on one exact match, with a proved matching engine.
 - [zipformer-rattle](https://github.com/ttv20/zipformer-rattle) - Speech recognition engine for Zipformer2 models, written in the Rust dialect without proofs.
+- [ds41-fast-rattle](https://github.com/christopherowen/ds41-fast-rattle) - Port of an engine that runs DeepSeek-V4.1-Flash on four DGX Sparks, with proved scheduling and memory paging.
+- [Moult](https://github.com/papaonlegs/moult) - Context store for AI agents, with proved rules for which notes may be changed or forgotten.
 
 ### Finance and blockchain apps
 

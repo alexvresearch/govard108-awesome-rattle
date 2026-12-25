@@ -462,6 +462,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-ssz](https://github.com/parithosh/rattle-ssz) - Ethereum's Simple Serialize with hashing, proved against EthLib and also packaged as a crate for stable Rust.
 - [gguf-rattle](https://github.com/jiayaoqijia/gguf-rattle) - Reader for GGUF model files that keeps every tensor inside the file, proved against a written format definition.
 - [pulldown-cmark-rattle](https://github.com/jiayaoqijia/pulldown-cmark-rattle) - CommonMark parser and HTML writer after the `pulldown-cmark` crate, proved to balance tags and escape text.
+- [safetensors-rattle](https://github.com/jiayaoqijia/safetensors-rattle) - Reader and writer for safetensors model files, proved to accept exactly the files of a written format definition.
 
 ### Text and Unicode
 
@@ -484,6 +485,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [regex-automata-rattle](https://github.com/jiayaoqijia/regex-automata-rattle) - Regular expressions with the syntax of the `regex` crate and a proved PikeVM matcher.
 - [similar-rattle](https://github.com/jiayaoqijia/similar-rattle) - Text and list diffs after the `similar` crate, proved to give both sides back.
 - [fst-rattle](https://github.com/jiayaoqijia/fst-rattle) - Compact sorted maps of byte strings after the `fst` crate, proved to return exactly what was stored.
+- [ttf-parser-rattle](https://github.com/jiayaoqijia/ttf-parser-rattle) - TrueType and OpenType font reader after the `ttf-parser` crate, proved never to panic or read outside the font.
 
 ### Cryptography
 
@@ -540,6 +542,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [lzma-rust2-rattle](https://github.com/jiayaoqijia/lzma-rust2-rattle) - LZMA, LZMA2 and XZ decoder after the `lzma-rust2` crate, proved against the format specifications.
 - [image-webp-rattle](https://github.com/jiayaoqijia/image-webp-rattle) - WebP decoder and lossless encoder after the `image-webp` crate, with proved pixel arithmetic.
 - [claxon-rattle](https://github.com/jiayaoqijia/claxon-rattle) - FLAC audio decoder after the `claxon` crate, with proved checksums, predictors and stereo decoding.
+- [zip-rattle](https://github.com/jiayaoqijia/zip-rattle) - ZIP reader and writer with stored and DEFLATE members, with proved records and checksums; the archive code is tested.
 
 ### Data structures
 
@@ -671,6 +674,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [FangEngine](https://github.com/pookiman/FangEngine) - 3D game engine with a procedural open world, proved memory safe on Linux except for its Vulkan and sound code.
 - [Trailbrake](https://github.com/palemdev/trailbrake) - Sim racing game with its own engine and physics; opponents, wheels and multiplayer are not proved yet.
 - [Silent Night in Rattle](https://github.com/aldegad/silent-night-in-rattle) - Path-traced Christmas short films with synthesized music, rendered on the CPU without external assets.
+- [3D Chess](https://github.com/makarov-mm/chess3d-rattle) - Chess game against the computer, ray traced on the CPU, with rules and search proved never to panic.
 
 ### Developer tools
 
@@ -721,6 +725,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [diamondback (haileyok)](https://github.com/haileyok/diamondback) - Atproto Personal Data Server with no C or database, proved memory safe down to machine code.
 - [rattle-cat](https://github.com/mikekelly/rattle-cat) - Test ACME certificate authority and client over post-quantum TLS 1.3, with a proved lifecycle model.
 - [Sqrl](https://github.com/scidonia/sqrl) - SQL query engine for Parquet files with joins, aggregates and a plan optimizer.
+- [Madang](https://github.com/openplatform-labs/madang) - Korean-language ERP server for sales, purchasing, stock and accounting, with five ledger functions proved.
 
 ### Operating systems, emulators and compilers
 
@@ -740,6 +745,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [zx-rattle](https://github.com/mark1010/zx-rattle) - 48K ZX Spectrum emulator with a browser screen, proved memory safe.
 - [AIS](https://github.com/tsigafoos/sccl-ais) - Bootable Linux system whose only program is a shell with a built-in Claude agent, partly proved panic-free.
 - [Glassbox](https://github.com/foggysteam/glassbox) - RISC-V emulator proved against its rulebook that runs Linux and Doom and can rewind to any moment.
+- [Rill](https://github.com/yablokolabs/rill) - Small scripting language with a parser and tree-walking interpreter, built without proofs.
 
 ### AI and agents
 
